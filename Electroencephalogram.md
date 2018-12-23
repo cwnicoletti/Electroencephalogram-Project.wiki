@@ -23,8 +23,8 @@ Introducing intensity or [amplitude](https://en.wikipedia.org/wiki/Amplitude), w
 * [Resistor](https://en.wikipedia.org/wiki/Resistor)
 * [Potentiometer](https://en.wikipedia.org/wiki/Potentiometer)
 * [Ceramic](https://en.wikipedia.org/wiki/Ceramic_capacitor), [Electrolytic](https://en.wikipedia.org/wiki/Electrolytic_capacitor), & [Film](https://en.wikipedia.org/wiki/Film_capacitor) Capacitors
-* Dual [Op-Amp](https://en.wikipedia.org/wiki/Operational_amplifier)
-* [Instrumentation Amplifier](https://en.wikipedia.org/wiki/Instrumentation_amplifier)
+* Dual [Op-Amp](https://en.wikipedia.org/wiki/Operational_amplifier) - [TL084CN](https://www.digikey.com/product-detail/en/texas-instruments/TL084CN/296-1784-5-ND/277429)
+* [Instrumentation Amplifier](https://en.wikipedia.org/wiki/Instrumentation_amplifier) - [AD620AN](https://www.digikey.com/product-detail/en/AD620ANZ/AD620ANZ-ND/750967)
 * [Sound Card](https://en.wikipedia.org/wiki/Sound_card)
 * [Electrodes](https://bio-medical.com/8mm-sintered-silver-silver-chloride-disc-with-48-inch-lead.html)
 ## Circuit functions
