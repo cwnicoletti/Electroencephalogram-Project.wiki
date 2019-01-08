@@ -7,6 +7,7 @@ Function of the electrodes is to measure the difference in positive and negative
 Since these waves of ions are calculated as a whole when they reach the electrodes, we can only receive the summation of negative and positive voltages. This means that the data we will be processing is a summation of all of the current activated and resting potentials within the brain at each time frame.
 ## Processing
 Our summation is processed through the different filters within our circuit board to give a band-pass relative to our desired range of frequencies, cutting out any unnecessary noise. Once these filters process this information, they are transferred via an aux cord to a computer for digital signal processing. Here we can further reduce noise through libraries such as [minim](http://code.compartmental.net/minim/) to receive only the frequencies we would like to read.
+***
 # **Data**
 ## Frequency
 A frequency is the number of occurences of a repeating event over time. This means that when the EEG is receiving signals, each individual signal is a measure of the periodic difference between the current signal and the last signal.
@@ -18,6 +19,7 @@ Here we are currently measuring:
 * Beta (12.5 - 30 Hz)
 ## Spectrograms (Intensity)
 Introducing intensity or [amplitude](https://en.wikipedia.org/wiki/Amplitude), we have a third dimensional addition to our previous two dimensional audio wave data. This will give us much more information to work with when computing this data into our AI structures.
+***
 # **Circuit**
 ## Electrodes Specifications
 [8mm Sintered Silver/Silver Chloride disc with 48 inch lead](https://bio-medical.com/8mm-sintered-silver-silver-chloride-disc-with-48-inch-lead.html). Chopped off end soldered to a wire plugged into the bread board. 
