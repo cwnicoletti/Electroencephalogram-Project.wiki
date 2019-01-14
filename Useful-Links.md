@@ -1,7 +1,9 @@
 _Here are some educational links that are crucial to understanding the EEG classification process_
 ***
 ### Physics behind hearing & listening
-* [Speed of Hearing](http://www.absabacusbrainstudy.com/speed-hearing/)
+* [Speed of hearing](https://blog.medel.com/the-speed-of-hearing/)
+  * [Speed of Hearing v2](http://www.absabacusbrainstudy.com/speed-hearing/)
+  * [Speed of Hearing v3](https://www.mos.org/sites/dev-elvis.mos.org/files/docs/education/mos_now-hear-this_sound-and-hearing.pdf)
 * [Speed of Listening](https://extension2.missouri.edu/cm150)
 ### Signal Processing
 * [A Beginner's Guide to Digital Signal Processing (DSP)](https://www.analog.com/en/design-center/landing-pages/001/beginners-guide-to-dsp.html)
