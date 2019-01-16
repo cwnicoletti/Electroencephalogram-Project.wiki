@@ -5,8 +5,8 @@ _A handy guide, and shortcut to circuit components & datasheets_
 ### Dual Op-Amp
 * [TL084CN](https://www.digikey.com/product-detail/en/texas-instruments/TL084CN/296-1784-5-ND/277429) x 2
 ### Capacitors
-* [10000pF/10nF, Ceramic](https://www.digikey.com/product-detail/en/kemet/C315C103K3G5TA/C315C103K3G5TA-ND/6646576) x 1
-* [20nF/0.022uF, Ceramic](https://www.digikey.com/product-detail/en/kemet/C315C223K3G5TA/C315C223K3G5TA-ND/6646580) x 1
+* [10000pF/10nF, Ceramic](https://www.digikey.com/product-detail/en/kemet/C322C103KBR5TA/399-11985-ND/5267738) x 1
+* [20nF/0.022uF, Ceramic](https://www.digikey.com/product-detail/en/kemet/C330C223K1G5TA/399-14059-ND/6562470) x 1
 * [100nF/0.1uF, Tantulum](https://www.digikey.com/product-detail/en/kemet/T322A104K035AS/399-1517-ND/419563) x 1
 * [200nF/0.2uF, Tantulum](https://www.digikey.com/product-detail/en/kemet/T322A224K035AS/399-1519-ND/419565) x 5
 * [1uF, Electrolytic](https://www.digikey.com/product-detail/en/nichicon/ULD1H010MDD1TD/493-14724-1-ND/6161732) x 1
