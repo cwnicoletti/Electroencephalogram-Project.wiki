@@ -23,5 +23,12 @@ _A handy guide, and shortcut to circuit components & datasheets_
 * [270kΩ](https://www.digikey.com/product-detail/en/stackpole-electronics-inc/CF14JT270K/CF14JT270KCT-ND/1830409) x 2
 * [1MΩ](https://www.digikey.com/product-detail/en/stackpole-electronics-inc/CF14JT1M00/CF14JT1M00CT-ND/1830423) x 1
 * [1kΩ, Potentiometer](https://www.digikey.com/product-detail/en/tt-electronics-bi/P160KN-0QD15B1K/987-1309-ND/2408886) x 1
+
+### Electrodes
+Current:
+[8mm Sintered Silver/Silver Chloride disc with 48 inch lead](https://bio-medical.com/8mm-sintered-silver-silver-chloride-disc-with-48-inch-lead.html)
+<br>Workshop:
+[Solid cast pure silver (99.9%) polished 9mm flat electrode ](https://bio-medical.com/silver-flat-eeg-electrode-40-inch.html)
+
 ### Stereo Cable
 [Male-to-Male 3.5mm, 3.3' length](https://www.digikey.com/product-detail/en/cnc-tech/770-10040-00100/1175-1449-ND/3828718) x 1
