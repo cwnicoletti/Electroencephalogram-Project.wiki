@@ -32,3 +32,6 @@ Current:
 
 ### Stereo Cable
 [Male-to-Male 3.5mm, 3.3' length](https://www.digikey.com/product-detail/en/cnc-tech/770-10040-00100/1175-1449-ND/3828718) x 1
+
+### Power Supply
+[9 Volt battery](https://www.amazon.com/AmazonBasics-Everyday-Alkaline-Batteries-8-Pack/dp/B00MH4QM1S?ref_=Oct_BSellerC_389576011_0&pf_rd_p=6739b13c-6b3b-575b-b58a-1dbe1c55cfc0&pf_rd_s=merchandised-search-6&pf_rd_t=101&pf_rd_i=389576011&pf_rd_m=ATVPDKIKX0DER&pf_rd_r=SR6BF52PBNC6JHQC1337&pf_rd_r=SR6BF52PBNC6JHQC1337&pf_rd_p=6739b13c-6b3b-575b-b58a-1dbe1c55cfc0) x 2
