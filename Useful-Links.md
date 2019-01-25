@@ -9,7 +9,8 @@ _Here are some educational links that are crucial to understanding the EEG class
 * [A Beginner's Guide to Digital Signal Processing (DSP)](https://www.analog.com/en/design-center/landing-pages/001/beginners-guide-to-dsp.html)
 * [How to Convert the Analog Signal to Digital Signal by ADC Converter](https://www.elprocus.com/analog-to-digital-adc-converter/)
 * [EEG and Application of Digital Signal Processing in EEG Signal Processing](https://www.researchgate.net/publication/299972293_EEG_and_Application_of_Digital_Signal_Processing_in_EEG_Signal_Processing)
-### Artificial Intelligence: Classification Approaches
+* [Digital Signal Processing book](https://www.analog.com/en/education/education-library/scientist_engineers_guide.html)
+### AI Classification Approaches
 * [An end-to-end deep learning approach to MI-EEG signal classification for BCIs](https://www.sciencedirect.com/science/article/pii/S0957417418305359)
 * [TensorFlow Speech Recognition Challenge](https://www.kaggle.com/c/tensorflow-speech-recognition-challenge#description)
   * Answer: [Speech representation and data exploration](https://www.kaggle.com/davids1992/speech-representation-and-data-exploration)
