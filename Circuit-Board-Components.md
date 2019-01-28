@@ -2,7 +2,7 @@ _A handy guide, and shortcut to circuit components & datasheets_
 ***
 ### Instrumentation Amplifier
 * [AD620ANZ](https://www.digikey.com/product-detail/en/analog-devices-inc/AD620ANZ/AD620ANZ-ND/750967) x 1
-### Dual Op-Amp
+### Quad Op-Amp
 * [TL084CN](https://www.digikey.com/product-detail/en/texas-instruments/TL084CN/296-1784-5-ND/277429) x 2
 ### Capacitors
 * [10000pF/10nF, Ceramic](https://www.digikey.com/product-detail/en/kemet/C322C103KBR5TA/399-11985-ND/5267738) x 1
