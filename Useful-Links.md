@@ -14,6 +14,7 @@ _Here are some educational links that are crucial to understanding the EEG class
 * [An end-to-end deep learning approach to MI-EEG signal classification for BCIs](https://www.sciencedirect.com/science/article/pii/S0957417418305359)
 * [TensorFlow Speech Recognition Challenge](https://www.kaggle.com/c/tensorflow-speech-recognition-challenge#description)
   * Answer: [Speech representation and data exploration](https://www.kaggle.com/davids1992/speech-representation-and-data-exploration)
+* [DataRobot](https://www.datarobot.com/product/)
 ### AI Noise Reduction
 * [Learning Image Restoration without Clean Data](https://arxiv.org/pdf/1803.04189.pdf)
 ### Informative YouTube Videos
