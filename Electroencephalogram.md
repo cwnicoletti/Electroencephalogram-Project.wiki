@@ -33,7 +33,7 @@ Introducing intensity or [amplitude](https://en.wikipedia.org/wiki/Amplitude), w
 * [Electrodes](https://bio-medical.com/8mm-sintered-silver-silver-chloride-disc-with-48-inch-lead.html)
 ## Circuit functions
 ### Filtering
-* 60 Hz [Notch Filter](https://en.wikipedia.org/wiki/Band-stop_filter)
+* 60 Hz [Notch Filter](https://en.wikipedia.org/wiki/Band-stop_filter) x 2
   * This is to reduce [Power Line Interference](https://www.ijser.org/researchpaper/Various-Techniques-for-Removal-of-Power-Line-Interference-From-ECG-Signal.pdf)
 * 7 Hz [High Pass Filter](https://en.wikipedia.org/wiki/High-pass_filter)
   * More specifically: [2-pole 7.23 Hz](https://www.electronics-tutorials.ws/filter/second-order-filters.html)
