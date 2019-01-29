@@ -1,16 +1,16 @@
 _A handy guide, and shortcut to circuit components & datasheets_
 ***
 ### Instrumentation Amplifier
-* [AD620ANZ](https://www.digikey.com/product-detail/en/analog-devices-inc/AD620ANZ/AD620ANZ-ND/750967) x 1
+* [AD620ANZ](https://www.jameco.com/webapp/wcs/stores/servlet/ProductDisplay?storeId=10001&langId=-1&catalogId=10001&pa=115174&productId=115174) x 1
 ### Quad Op-Amp
-* [TL084CN](https://www.digikey.com/product-detail/en/texas-instruments/TL084CN/296-1784-5-ND/277429) x 2
+* [TL084CN](https://www.jameco.com/webapp/wcs/stores/servlet/ProductDisplay?storeId=10001&langId=-1&catalogId=10001&pa=33267&productId=33267) x 2
 ### Capacitors
 * [10000pF/10nF, Ceramic](https://www.digikey.com/product-detail/en/kemet/C322C103KBR5TA/399-11985-ND/5267738) x 1
-* [20nF/0.022uF, Ceramic](https://www.digikey.com/product-detail/en/kemet/C330C223K1G5TA/399-14059-ND/6562470) x 1
-* [100nF/0.1uF, Tantulum](https://www.digikey.com/product-detail/en/kemet/T322A104K035AS/399-1517-ND/419563) x 1
-* [200nF/0.2uF, Tantulum](https://www.digikey.com/product-detail/en/kemet/T322A224K035AS/399-1519-ND/419565) x 5
-* [1uF, Electrolytic](https://www.digikey.com/product-detail/en/nichicon/ULD1H010MDD1TD/493-14724-1-ND/6161732) x 1
-* [10uF, Electrolytic](https://www.digikey.com/product-detail/en/nichicon/UCS2G100MPD1TD/493-7383-1-ND/3768671) x 2
+* [20nF/0.022uF, Ceramic](https://www.jameco.com/webapp/wcs/stores/servlet/ProductDisplay?storeId=10001&langId=-1&catalogId=10001&pa=332655&productId=332655) x 1
+* [100nF/0.1uF, Tantulum](https://www.jameco.com/webapp/wcs/stores/servlet/ProductDisplay?storeId=10001&langId=-1&catalogId=10001&pa=33486&productId=33486) x 1
+* [200nF/0.2uF, Tantulum](https://www.jameco.com/webapp/wcs/stores/servlet/ProductDisplay?storeId=10001&langId=-1&catalogId=10001&pa=33507&productId=33507) x 5
+* [1uF, Electrolytic](https://www.jameco.com/webapp/wcs/stores/servlet/ProductDisplay?storeId=10001&langId=-1&catalogId=10001&pa=330431&productId=330431) x 1
+* [10uF, Electrolytic](https://www.jameco.com/webapp/wcs/stores/servlet/ProductDisplay?storeId=10001&langId=-1&catalogId=10001&pa=29891&productId=29891) x 2
 ### Resistors
 * [12Ω](https://www.digikey.com/product-detail/en/yageo/FMP100JR-52-12R/12WCT-ND/2058894) x 2
 * [220Ω](https://www.digikey.com/product-detail/en/stackpole-electronics-inc/CF14JT220R/CF14JT220RCT-ND/1830334) x 1
@@ -22,16 +22,13 @@ _A handy guide, and shortcut to circuit components & datasheets_
 * [220kΩ](https://www.digikey.com/product-detail/en/stackpole-electronics-inc/CF12JT220K/CF12JT220KCT-ND/1830532) x 1
 * [270kΩ](https://www.digikey.com/product-detail/en/stackpole-electronics-inc/CF14JT270K/CF14JT270KCT-ND/1830409) x 2
 * [1MΩ](https://www.digikey.com/product-detail/en/stackpole-electronics-inc/CF14JT1M00/CF14JT1M00CT-ND/1830423) x 1
-* [1kΩ, Potentiometer](https://www.digikey.com/product-detail/en/tt-electronics-bi/P160KN-0QD15B1K/987-1309-ND/2408886) x 1
+* [1kΩ, Potentiometer](https://www.jameco.com/webapp/wcs/stores/servlet/ProductDisplay?storeId=10001&langId=-1&catalogId=10001&pa=2246750&productId=2246750) x 1
 
 ### Electrodes
-Current:
-[8mm Sintered Silver/Silver Chloride disc with 48 inch lead](https://bio-medical.com/8mm-sintered-silver-silver-chloride-disc-with-48-inch-lead.html)
-<br>Workshop:
-[Solid cast pure silver (99.9%) polished 9mm flat electrode ](https://bio-medical.com/silver-flat-eeg-electrode-40-inch.html)
+* [Gold Cup Electrodes](https://shop.openbci.com/collections/frontpage/products/openbci-gold-cup-electrodes?variant=9056028163)
 
 ### Stereo Cable
-[Male-to-Male 3.5mm, 3.3' length](https://www.digikey.com/product-detail/en/cnc-tech/770-10040-00100/1175-1449-ND/3828718) x 1
+* [Stereo 3.5mm Male Plug To 3.5mm Male Plug 12 Foot Cable](https://www.jameco.com/webapp/wcs/stores/servlet/ProductDisplay?storeId=10001&langId=-1&catalogId=10001&pa=228507&productId=228507) x 1
 
 ### Power Supply
-[9 Volt battery](https://www.amazon.com/AmazonBasics-Everyday-Alkaline-Batteries-8-Pack/dp/B00MH4QM1S?ref_=Oct_BSellerC_389576011_0&pf_rd_p=6739b13c-6b3b-575b-b58a-1dbe1c55cfc0&pf_rd_s=merchandised-search-6&pf_rd_t=101&pf_rd_i=389576011&pf_rd_m=ATVPDKIKX0DER&pf_rd_r=SR6BF52PBNC6JHQC1337&pf_rd_r=SR6BF52PBNC6JHQC1337&pf_rd_p=6739b13c-6b3b-575b-b58a-1dbe1c55cfc0) x 2
+* [9 Volt battery](https://www.amazon.com/AmazonBasics-Everyday-Alkaline-Batteries-8-Pack/dp/B00MH4QM1S?ref_=Oct_BSellerC_389576011_0&pf_rd_p=6739b13c-6b3b-575b-b58a-1dbe1c55cfc0&pf_rd_s=merchandised-search-6&pf_rd_t=101&pf_rd_i=389576011&pf_rd_m=ATVPDKIKX0DER&pf_rd_r=SR6BF52PBNC6JHQC1337&pf_rd_r=SR6BF52PBNC6JHQC1337&pf_rd_p=6739b13c-6b3b-575b-b58a-1dbe1c55cfc0) x 2
