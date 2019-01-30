@@ -5,7 +5,7 @@ _A handy guide, and shortcut to circuit components & datasheets_
 ### Quad Op-Amp
 * [TL084CN](https://www.jameco.com/webapp/wcs/stores/servlet/ProductDisplay?storeId=10001&langId=-1&catalogId=10001&pa=33267&productId=33267) x 2
 ### Capacitors
-* [10000pF/10nF, Ceramic](https://www.digikey.com/product-detail/en/kemet/C322C103KBR5TA/399-11985-ND/5267738) x 1
+* [10000pF/10nF, Ceramic](https://www.jameco.com/webapp/wcs/stores/servlet/ProductDisplay?storeId=10001&langId=-1&catalogId=10001&pa=332647&productId=332647) x 1
 * [20nF/0.022uF, Ceramic](https://www.jameco.com/webapp/wcs/stores/servlet/ProductDisplay?storeId=10001&langId=-1&catalogId=10001&pa=332655&productId=332655) x 1
 * [100nF/0.1uF, Tantulum](https://www.jameco.com/webapp/wcs/stores/servlet/ProductDisplay?storeId=10001&langId=-1&catalogId=10001&pa=33486&productId=33486) x 1
 * [200nF/0.2uF, Tantulum](https://www.jameco.com/webapp/wcs/stores/servlet/ProductDisplay?storeId=10001&langId=-1&catalogId=10001&pa=33507&productId=33507) x 5
