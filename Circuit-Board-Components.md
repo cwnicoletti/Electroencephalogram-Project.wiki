@@ -12,16 +12,16 @@ _A handy guide, and shortcut to circuit components & datasheets_
 * [1uF, Electrolytic](https://www.jameco.com/webapp/wcs/stores/servlet/ProductDisplay?storeId=10001&langId=-1&catalogId=10001&pa=330431&productId=330431) x 1
 * [10uF, Electrolytic](https://www.jameco.com/webapp/wcs/stores/servlet/ProductDisplay?storeId=10001&langId=-1&catalogId=10001&pa=29891&productId=29891) x 2
 ### Resistors
-* [12Ω](https://www.digikey.com/product-detail/en/yageo/FMP100JR-52-12R/12WCT-ND/2058894) x 2
-* [220Ω](https://www.digikey.com/product-detail/en/stackpole-electronics-inc/CF14JT220R/CF14JT220RCT-ND/1830334) x 1
-* [560Ω](https://www.digikey.com/product-detail/en/stackpole-electronics-inc/CF14JT560R/CF14JT560RCT-ND/1830344) x 1
-* [22kΩ](https://www.digikey.com/product-detail/en/stackpole-electronics-inc/CF14JT22K0/CF14JT22K0CT-ND/1830383) x 2
-* [47kΩ](https://www.digikey.com/product-detail/en/stackpole-electronics-inc/CF14JT47K0/CF14JT47K0CT-ND/1830391) x 1
-* [100kΩ](https://www.digikey.com/product-detail/en/stackpole-electronics-inc/CF14JT100K/CF14JT100KCT-ND/1830399) x 2
-* [180kΩ](https://www.digikey.com/product-detail/en/stackpole-electronics-inc/CF14JT180K/CF14JT180KCT-ND/1830405) x 2
-* [220kΩ](https://www.digikey.com/product-detail/en/stackpole-electronics-inc/CF12JT220K/CF12JT220KCT-ND/1830532) x 1
-* [270kΩ](https://www.digikey.com/product-detail/en/stackpole-electronics-inc/CF14JT270K/CF14JT270KCT-ND/1830409) x 2
-* [1MΩ](https://www.digikey.com/product-detail/en/stackpole-electronics-inc/CF14JT1M00/CF14JT1M00CT-ND/1830423) x 1
+* [12Ω](https://www.jameco.com/webapp/wcs/stores/servlet/ProductDisplay?storeId=10001&langId=-1&catalogId=10001&productId=690401) x 2
+* [220Ω](https://www.jameco.com/webapp/wcs/stores/servlet/ProductDisplay?storeId=10001&langId=-1&catalogId=10001&productId=690700) x 1
+* [560Ω](https://www.jameco.com/webapp/wcs/stores/servlet/ProductDisplay?storeId=10001&langId=-1&catalogId=10001&productId=690806) x 1
+* [22kΩ](https://www.jameco.com/webapp/wcs/stores/servlet/ProductDisplay?storeId=10001&langId=-1&catalogId=10001&productId=691180) x 2
+* [47kΩ](https://www.jameco.com/webapp/wcs/stores/servlet/ProductDisplay?storeId=10001&langId=-1&catalogId=10001&productId=691260) x 1
+* [100kΩ](https://www.jameco.com/webapp/wcs/stores/servlet/ProductDisplay?storeId=10001&langId=-1&catalogId=10001&productId=691340) x 2
+* [180kΩ](https://www.jameco.com/webapp/wcs/stores/servlet/ProductDisplay?storeId=10001&langId=-1&catalogId=10001&productId=691403) x 2
+* [220kΩ](https://www.jameco.com/webapp/wcs/stores/servlet/ProductDisplay?storeId=10001&langId=-1&catalogId=10001&productId=691420) x 1
+* [270kΩ](https://www.jameco.com/webapp/wcs/stores/servlet/ProductDisplay?storeId=10001&langId=-1&catalogId=10001&productId=691446) x 2
+* [1MΩ](https://www.jameco.com/webapp/wcs/stores/servlet/ProductDisplay?storeId=10001&langId=-1&catalogId=10001&productId=2245095) x 1
 * [1kΩ, Potentiometer](https://www.jameco.com/webapp/wcs/stores/servlet/ProductDisplay?storeId=10001&langId=-1&catalogId=10001&pa=2246750&productId=2246750) x 1
 
 ### Electrodes
