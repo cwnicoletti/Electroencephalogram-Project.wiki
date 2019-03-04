@@ -22,3 +22,6 @@ _Here are some educational links that are crucial to understanding the EEG class
 * [3Blue1Brown Neural Network Playlist](https://www.youtube.com/watch?v=aircAruvnKk&list=PLZHQObOWTQDNU6R1_67000Dx_ZCJB-3pi)
 * [Operational Amplifiers](https://www.youtube.com/watch?v=lJDjWZqhpVc&index=11&list=PLoXzgWWY3jxg-xoHOmq43VqCGVyBQRfBn&t=188s)
 * [Instrumentation Amplifiers](https://www.youtube.com/watch?v=E746YZrM97U&index=12&list=PLoXzgWWY3jxg-xoHOmq43VqCGVyBQRfBn&t=166s)
+
+### Informative YouTube Videos
+* [PyAudio](https://people.csail.mit.edu/hubert/pyaudio/docs/#class-stream)
